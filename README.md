@@ -28,4 +28,4 @@ Fewer tokens do not automatically mean a faster or cheaper run, though. In a stu
 
 See [papers.md](papers.md) for the 2026 papers behind this introduction.
 
-*This introduction was drafted with AI assistance. Numbers are the paper authors' own claims and have not been reproduced here.*
+
