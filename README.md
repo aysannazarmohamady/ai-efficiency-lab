@@ -2,6 +2,8 @@
 
 > Learn what AI efficiency really means and how to apply it: better results with fewer tokens, lower cost, and less compute.
 
+<img width="1280" height="640" alt="image" src="https://github.com/user-attachments/assets/a5dcce47-d075-44de-a571-32221ca082d8" />
+
 ## What is AI efficiency?
 
 AI efficiency means getting the same useful answer from an AI model while using less money, time, memory or electricity. Think of driving to the shops. You can take a big truck or a small car. You can take the long road or the short one. You can make one trip or five, and you can remember what you bought last week instead of checking every shelf again. Each trip ends in the same place, but the cost is very different. AI models work the same way: the same question can be answered by a huge or a small model, with a long or a short "chain of thought", and with or without reusing earlier work.
