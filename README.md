@@ -1,2 +1,3 @@
-# ai-efficiency-lab
-Learn what AI efficiency really means and how to apply it: better results with fewer tokens, lower cost, and less compute.
+# AI Efficiency Lab
+
+A place to learn what efficiency in AI means, and to practice it. Through clear explanations, hands-on experiments, and benchmarks, we explore how to get more out of AI while spending less.
